@@ -2,7 +2,7 @@ Welcome to the SWM-Bizkicks-Backend wiki!
 
 ## 개발 문서
 - [개발 규칙]()
-- [기술 스택]()
+- [기술 스택](https://github.com/hyelie/SWM-Bizkicks-Backend/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [API 명세](https://github.com/hyelie/SWM-Bizkicks-Backend/wiki/API-%EB%AA%85%EC%84%B8)
    - [회원관리](https://github.com/hyelie/SWM-Bizkicks-Backend/wiki/%ED%9A%8C%EC%9B%90%EA%B4%80%EB%A6%AC-API)
    - [계약관리](https://github.com/hyelie/SWM-Bizkicks-Backend/wiki/%EA%B3%84%EC%95%BD%EA%B4%80%EB%A6%AC-API)
