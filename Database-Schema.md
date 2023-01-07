@@ -1,0 +1,1 @@
+![](https://github.com/hyelie/SWM-Bizkicks-Backend/blob/CsvAPI/images/dbschema.png)
