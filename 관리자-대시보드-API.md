@@ -83,7 +83,7 @@ Default:
 
 <br>
 
-### ~~2) 전체 이용시간 - 얘 굳이 필요함..?~~
+### ~~2) 전체 이용시간 ~~
 
 `/dashboard/total-time?from=x&to=y`
 
