@@ -1,4 +1,4 @@
-Welcome to the SWM-Bizkicks-Backend wiki!
+비즈킥스 위키에 오신 것을 환영합니다!
 
 ## 개발 문서
 - [개발 규칙](https://github.com/hyelie/SWM-Bizkicks-Backend/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
